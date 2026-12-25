@@ -11,6 +11,8 @@ $$\exists c > 0,\; \exists N \in \mathbb{N} \;\text{ such that }\; \forall n \ge
 
 ![image](https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQIusBAVf5QWX_7PSfSimS-sQkXssDwjk_lqH8MwumV7E--CsqC1LGMXMZk4FUmODluSUDSA8NkT9KHFXY)
 
+> In here $N$ is written as $n_0$.
+
 ### Related Asymptotic Classes
 
 | Notation | Informal Role | Defining Condition (for $n \geq n_0$, non-negative $f, g$) |
