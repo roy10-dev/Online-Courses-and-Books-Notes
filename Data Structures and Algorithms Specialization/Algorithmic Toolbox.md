@@ -22,12 +22,11 @@ $$\exists c > 0,\; \exists N \in \mathbb{N} \;\text{ such that }\; \forall n \ge
 | $\Theta(g)$ | Asymptotic tight bound | $c_1 g(n) \leq f(n) \leq c_2 g(n)$ for some $c_1, c_2 > 0$ |
 
 ---
+### Breaking Down Every Part
 
 >> This equation is the formal mathematical definition of **Big-O Notation**:
 >> $$f(n) = O(g(n)) \quad \text{or} \quad f \preceq g$$
 >> If there exist constants $N$ and $c$ so that for all $n \ge N$, $f(n) \le c \cdot g(n)$.
-> 
-### Breaking Down Every Part
 
 Think of this as saying **"$f(n)$ grows no faster than $g(n)$"** (up to a constant factor) once the input gets large enough.
   
