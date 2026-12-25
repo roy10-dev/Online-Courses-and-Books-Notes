@@ -28,7 +28,7 @@ $$\exists c > 0,\; \exists N \in \mathbb{N} \;\text{ such that }\; \forall n \ge
 >> $$f(n) = O(g(n)) \quad \text{or} \quad f \preceq g$$
 >> If there exist constants $N$ and $c$ so that for all $n \ge N$, $f(n) \le c \cdot g(n)$.
 
-Think of this as saying **"$f(n)$ grows no faster than $g(n)$"** (up to a constant factor) once the input gets large enough.
+Think of this as saying " **$f(n)$ grows no faster than $g(n)$** " (up to a constant factor) once the input gets large enough.
   
 - **$f(n)$**: The actual runtime (or number of operations) of your algorithm for an input of size $n$.
     
@@ -40,7 +40,7 @@ Think of this as saying **"$f(n)$ grows no faster than $g(n)$"** (up to a consta
     
 - **$f(n) \le c \cdot g(n)$**: Once you pass the threshold $N$, the scaled function $c \cdot g(n)$ acts as a permanent **upper bound (ceiling)** that $f(n)$ never crosses.
     
-- **$f \preceq g$**: Shorthand notation used in this course meaning "$f$ is asymptotically at most $g$."
+- **$f \preceq g$**: Shorthand notation used in this course meaning " $f$ is asymptotically at most $g$."
 
 ### Concrete Example
 
@@ -51,7 +51,8 @@ We want to prove that $f(n) = O(n)$, so here $g(n) = n$.
   
 To satisfy the definition, we just need to find **one** valid pair of constants $c$ and $N$ such that:
   
-$$3n + 10 \le c \cdot n \quad \text{for all } n \ge N$$
+$$3n + 10 \le c \cdot n \quad \text{for all } n \ge N$$  
+
 **Step 1: Pick a value for $c$.**
 Since the leading term is $3n$, pick a $c$ slightly bigger than $3$. Let's try **$c = 4$**.
   
@@ -93,7 +94,8 @@ To pick $g(n)$ from any runtime expression $f(n)$, follow two simple rules:
 
 Here is the standard growth-rate hierarchy from slowest to fastest:
 
-$$1 \;\prec\; \log n \;\prec\; n \;\prec\; n \log n \;\prec\; n^2 \;\prec\; n^3 \;\prec\; 2^n \;\prec\; n!$$
+$$1 \prec \log n \prec n \prec n\log n \prec n^2 \prec n^3 \prec 2^n \prec n!$$
+
 Whatever term in your $f(n)$ sits **farthest to the right** in this order (without its coefficient) is your $g(n)$.
 
 
