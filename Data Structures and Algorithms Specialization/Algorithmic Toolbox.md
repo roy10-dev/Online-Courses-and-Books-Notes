@@ -114,10 +114,12 @@ _(Note: Technically, $O(g(n))$ is just an upper bound, so $3n + 10 = O(n^2)$ is 
 Let's use the example from the lecture:
   
 $$f(n) = 3n^2 + 5n + 2$$
+  
 **Step 1: Find $g(n)$.**
 Compare the three terms: $3n^2$, $5n$, and $2$. As $n$ gets huge, $n^2$ completely dominates $n$ and $2$. Drop the coefficient $3$, so:
   
 $$g(n) = n^2$$
+  
 **Step 2: Find constants $N$ and $c$ so that $f(n) \le c \cdot g(n)$ for all $n \ge N$.**
 We want to replace every lower-order term with $n^2$ so they are easy to combine.
   
@@ -135,6 +137,7 @@ $$3n^2 + 5n + 2 \le 3n^2 + 5n^2 + 2n^2$$
 Combine the terms on the right:
   
 $$3n^2 + 5n + 2 \le 10n^2$$
+  
 **Step 3: Read off your constants.**
 This gives us:
   
