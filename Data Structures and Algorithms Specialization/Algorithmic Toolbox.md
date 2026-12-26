@@ -151,3 +151,4 @@ _(Quick shortcut: for any polynomial with positive terms, you can always just su
   
 Because $f(n) \le 10 \cdot n^2$ holds for every $n \ge 1$, we have proved:
 $$3n^2 + 5n + 2 = O(n^2)$$
+
